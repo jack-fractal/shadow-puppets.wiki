@@ -44,4 +44,4 @@ They keep their Shadows in a jar in the cellar. Some days, they even manage to c
 Really like Implicated Person. Think they're great. Will be REALLY SURPRISED about the smooching, if this is brought up, but will try to be Cool Dad/Mom about it with moderate levels of success.
 
 Implicated Person
-A sympathetic acquaintance. Sad eyes, natural hair. Very shy. Their shadow is big and monopolizes their attention. Their best friend is IP.
+A sympathetic acquaintance. Sad eyes, natural hair. Very shy. Their shadow is big and monopolizes their attention. Their best friend is Soft Judgey Friend.
